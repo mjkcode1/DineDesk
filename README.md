@@ -85,7 +85,7 @@ Here is a preview of the DineDesk interface:
 ![Screenshot 2025-10-03 093051](https://github.com/user-attachments/assets/d4da51a4-dfe8-4cc1-ae49-745f6e1ae17a) 
 ![Screenshot 2025-10-03 093106](https://github.com/user-attachments/assets/09c31cf7-e960-4ea5-a858-8807317486b7)
 ![Screenshot 2025-10-03 093133](https://github.com/user-attachments/assets/b1da1faa-7e71-49be-972a-432029a1e7c3) 
-![Screenshot 2025-10-03 093424](https://github.com/user-attachments/assets/8aa897a0-d290-42fa-b08b-1ecd42735634") 
+![Screenshot 2025-10-03 093424](https://github.com/user-attachments/assets/8aa897a0-d290-42fa-b08b-1ecd42735634) 
 ![Screenshot 2025-10-03 093437](https://github.com/user-attachments/assets/48a89f86-b750-4970-a542-5e5d7b1355be)
 
 ## Project Structure
